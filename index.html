@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4D0812">
+
+  <title>Our Little Universe</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./index.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+  <!-- LOGIN GATE -->
+  <div id="loginScreen" style="position:fixed;inset:0;z-index:999;display:flex;align-items:center;justify-content:center;padding:20px;background:radial-gradient(ellipse at 20% 20%,rgba(150,178,206,0.22),transparent 45%),var(--burgundy-dark)">
+    <div class="panel" style="width:100%;max-width:420px;text-align:center;padding:34px 26px;border-radius:24px;border:1px solid var(--sky-accent);box-shadow:0 24px 60px rgba(0,0,0,0.45)">
+      <span class="eyebrow">PRIVATE GATEWAY • N & A</span>
+      <div style="font-size:34px;color:var(--sky-accent);margin:8px 0">✦ ♡ ✦</div>
+      <h2 id="loginQuote" style="font-size:21px;line-height:1.6;margin-bottom:10px;color:var(--cream)">
+        "Only the two of us know where the key to this world is..."
+      </h2>
+      <p class="muted" style="margin-bottom:20px">Enter our secret code to open Our Little Universe</p>
+
+      <form id="loginForm" style="display:grid;gap:12px;text-align:left">
+        <div>
+          <label class="eyebrow" style="margin-bottom:6px">SECRET PASSWORD</label>
+          <input type="password" id="loginPasswordInput" placeholder="Enter password..." required autocomplete="current-password">
+        </div>
+        <button type="submit" class="primary-btn" style="width:100%;padding:14px;font-size:12px">
+          Unlock Our Universe ↗
+        </button>
+      </form>
+
+      <p id="loginErrorMsg" style="display:none;color:#ffb4c0;font-size:11px;margin-top:12px">
+        Wrong password! Try again ♡
+      </p>
+    </div>
+  </div>
+
+<div class="app">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+
+    <div class="brand">
+      <div class="brand-icon">✦</div>
+      <div>
+        <h2>Our Little</h2>
+        <span>UNIVERSE</span>
+      </div>
+    </div>
+
+    <div class="profile-mini">
+      <div class="avatar-pair">
+        <div class="avatar">N</div>
+        <div class="avatar second">A</div>
+      </div>
+      <div>
+        <strong>Niyayesh & Artin</strong>
+        <small>Our own little world</small>
+      </div>
+    </div>
+
+    <nav class="navigation">
+
+      <span class="nav-label">YOUR UNIVERSE</span>
+
+      <button class="nav-item active" data-page="home">
+        <i data-lucide="layout-dashboard"></i>
+        <span>Home</span>
+      </button>
+
+      <button class="nav-item" data-page="memories">
+        <i data-lucide="images"></i>
+        <span>Our Memories</span>
+      </button>
+
+      <button class="nav-item" data-page="story">
+        <i data-lucide="clock-3"></i>
+        <span>Our Story</span>
+      </button>
+
+      <button class="nav-item" data-page="childhood">
+        <i data-lucide="baby"></i>
+        <span>Little Us</span>
+      </button>
+
+      <button class="nav-item" data-page="letters">
+        <i data-lucide="mail"></i>
+        <span>Letters to You</span>
+      </button>
+
+      <button class="nav-item" data-page="kisses">
+        <i data-lucide="mic"></i>
+        <span>Kiss Voice Notes 💋</span>
+      </button>
+
+      <button class="nav-item" data-page="safe">
+        <i data-lucide="heart-handshake"></i>
+        <span>A Safe Place</span>
+      </button>
+
+      <button class="nav-item" data-page="health">
+        <i data-lucide="heart-pulse"></i>
+        <span>Our Health</span>
+      </button>
+
+      <button class="nav-item" data-page="achievements">
+        <i data-lucide="trophy"></i>
+        <span>Our Little Wins</span>
+      </button>
+
+      <span class="nav-label">OUR FUTURE</span>
+
+      <button class="nav-item" data-page="plans">
+        <i data-lucide="calendar-heart"></i>
+        <span>Our Plans & Future</span>
+      </button>
+
+      <button class="nav-item" data-page="promises">
+        <i data-lucide="shield-check"></i>
+        <span>Promises We Keep</span>
+      </button>
+
+      <button class="nav-item" data-page="food">
+        <i data-lucide="utensils"></i>
+        <span>Made With Love</span>
+      </button>
+
+      <button class="nav-item" data-page="wishes">
+        <i data-lucide="sparkles"></i>
+        <span>A Jar Full of Us</span>
+      </button>
+
+      <button class="nav-item" data-page="wedding">
+        <i data-lucide="gem"></i>
+        <span>The Day We Dream Of</span>
+      </button>
+
+      <span class="nav-label">PERSONAL SPACE</span>
+
+      <button class="nav-item" data-page="private">
+        <i data-lucide="lock-keyhole"></i>
+        <span>My Private Space</span>
+      </button>
+
+      <button class="nav-item" data-page="about">
+        <i data-lucide="users"></i>
+        <span>All About Us</span>
+      </button>
+
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="tiny-star">✧</div>
+      <p>Somewhere between<br>you and me.</p>
+      <small>Made of little moments ♡</small>
+    </div>
+
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main-content">
+
+    <header class="topbar">
+
+      <button class="menu-toggle" id="menuToggle">
+        <i data-lucide="menu"></i>
+      </button>
+
+      <div class="breadcrumb">
+        <span>Our Universe</span>
+        <span>/</span>
+        <strong id="currentPage">Home</strong>
+      </div>
+
+      <div class="top-actions">
+        <span class="online-dot"></span>
+        <span class="couple-status">Our private space</span>
+        <button type="button" class="small-btn" id="lockUniverseBtn" title="Lock screen">🔒 Lock</button>
+        <div class="top-avatar">N&A</div>
+      </div>
+
+    </header>
+
+    <div class="page-container">
+
+      <!-- HOME -->
+      <section class="page active" id="page-home">
+
+        <div class="welcome-section">
+
+          <div class="welcome-text">
+            <span class="eyebrow">A LITTLE WORLD FOR TWO</span>
+
+            <h1>Welcome to Our<br><em>Universe.</em></h1>
+
+            <p>
+              A place where our memories live,
+              our dreams grow and every little moment matters.
+            </p>
+
+            <button class="primary-btn" data-go="memories">
+              Explore our memories <span>↗</span>
+            </button>
+          </div>
+
+          <div class="welcome-art">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="planet">N <span>♡</span> A</div>
+
+            <span class="floating-star star-one">✦</span>
+            <span class="floating-star star-two">✧</span>
+            <span class="floating-star star-three">✦</span>
+            <span class="floating-star star-four">·</span>
+          </div>
+
+        </div>
+
+        <!-- AUTO COUNTER -->
+        <div class="panel" id="relationshipCounterPanel" style="margin-top:18px">
+          <div class="panel-heading">
+            <div>
+              <span class="eyebrow">LIVE TOGETHER COUNTER</span>
+              <h3>Our Days Together ♡</h3>
+            </div>
+            <button type="button" class="small-btn" id="toggleCounterSettings">
+              Set dates ⚙
+            </button>
+          </div>
+
+          <div id="counterSettingsBox" style="display:none;margin-bottom:16px;padding:14px;background:var(--burgundy-input);border:1px solid var(--border);border-radius:14px">
+            <div class="future-add-row">
+              <div>
+                <label class="eyebrow" style="margin-bottom:6px">START DATE (TOGETHER)</label>
+                <input type="date" id="togetherStartDate">
+              </div>
+              <div>
+                <label class="eyebrow" style="margin-bottom:6px">NEXT ANNIVERSARY DATE</label>
+                <input type="date" id="nextAnniversaryDate">
+              </div>
+              <button type="button" class="primary-btn" id="saveCounterDatesBtn" style="align-self:end">
+                Save dates
+              </button>
+            </div>
+          </div>
+
+          <div class="stats-grid">
+            <article class="stat-card">
+              <span class="stat-icon">♡</span>
+              <strong id="daysTogetherCount">0</strong>
+              <span>Days together</span>
+            </article>
+
+            <article class="stat-card">
+              <span class="stat-icon">✦</span>
+              <strong id="yearsMonthsTogether">0y 0m</strong>
+              <span>Years & months</span>
+            </article>
+
+            <article class="stat-card">
+              <span class="stat-icon">⏳</span>
+              <strong id="daysToAnniversaryCount">--</strong>
+              <span>Days to anniversary</span>
+            </article>
+
+            <article class="stat-card">
+              <span class="stat-icon">☾</span>
+              <strong id="liveClockTimer">00:00:00</strong>
+              <span>Today's live clock</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">OUR LITTLE COLLECTION</span>
+            <h2>Everything about us</h2>
+          </div>
+
+          <span class="muted">A world only we know</span>
+        </div>
+
+        <div class="stats-grid">
+
+          <article class="stat-card">
+            <span class="stat-icon">♡</span>
+            <strong id="memoryCount">0</strong>
+            <span>Memories saved</span>
+          </article>
+
+          <article class="stat-card">
+            <span class="stat-icon">✉</span>
+            <strong id="letterCount">0</strong>
+            <span>Little letters</span>
+          </article>
+
+          <article class="stat-card">
+            <span class="stat-icon">💋</span>
+            <strong id="kissCount">0</strong>
+            <span>Kiss voice notes</span>
+          </article>
+
+          <article class="stat-card">
+            <span class="stat-icon">♧</span>
+            <strong id="promiseCount">0</strong>
+            <span>Promises to keep</span>
+          </article>
+
+        </div>
+
+        <div class="home-grid">
+
+          <article class="panel featured-panel">
+            <div class="panel-heading">
+              <div>
+                <span class="eyebrow">A MEMORY TO KEEP</span>
+                <h3>Our Memories</h3>
+              </div>
+
+              <button class="text-btn" data-go="memories">
+                View all ↗
+              </button>
+            </div>
+
+            <div class="memory-preview" id="homeMemory">
+              <div class="empty-art">✧</div>
+              <p>Our next beautiful memory belongs here.</p>
+            </div>
+          </article>
+
+          <article class="panel quote-panel">
+            <span class="quote-symbol">“</span>
+            <p>In a universe full of stars, I would still look for you.</p>
+            <span class="quote-author">A LITTLE REMINDER FOR US</span>
+          </article>
+
+        </div>
+
+        <div class="panel quick-panel">
+          <div class="panel-heading">
+            <div>
+              <span class="eyebrow">MAKE SOMETHING SPECIAL</span>
+              <h3>Little things we can do</h3>
+            </div>
+          </div>
+
+          <div class="quick-actions">
+            <button data-go="letters">✉ Write & reply letters</button>
+            <button data-go="kisses">💋 Send a kiss voice</button>
+            <button data-go="plans">⌁ Future & Anniversary</button>
+            <button data-go="promises">♡ Sacred promises</button>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- MEMORIES -->
+      <section class="page" id="page-memories">
+
+        <div class="page-intro">
+          <span class="eyebrow">THE MOMENTS THAT ARE OURS</span>
+          <h1>Our <em>Memories.</em></h1>
+          <p>Little moments, forever in our universe.</p>
+        </div>
+
+        <div class="toolbar">
+          <div class="filter-tabs">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="photo">Photos</button>
+            <button class="filter-btn" data-filter="video">Videos</button>
+          </div>
+
+          <button class="primary-btn" id="addMemoryBtn">
+            + Add memory
+          </button>
+        </div>
+
+        <div class="memory-grid" id="memoryGrid"></div>
+
+      </section>
+
+      <!-- CHILDHOOD -->
+      <section class="page" id="page-childhood">
+
+        <div class="page-intro">
+          <span class="eyebrow">BEFORE WE KNEW EACH OTHER</span>
+          <h1>Little <em>Us.</em></h1>
+          <p>Two little worlds, long before they became one.</p>
+        </div>
+
+        <div class="childhood-grid">
+
+          <article class="child-card">
+            <div class="child-image" id="childImageN">
+              <span>✧</span>
+            </div>
+
+            <div class="child-info">
+              <span class="eyebrow">LITTLE GIRL</span>
+              <h2>Niyayesh</h2>
+              <p>A little piece of my childhood.</p>
+
+              <label class="upload-btn">
+                Add childhood photo
+                <input type="file" id="childUploadN" accept="image/*" hidden>
+              </label>
+            </div>
+          </article>
+
+          <article class="child-card">
+            <div class="child-image" id="childImageA">
+              <span>✧</span>
+            </div>
+
+            <div class="child-info">
+              <span class="eyebrow">LITTLE BOY</span>
+              <h2>Artin</h2>
+              <p>A little piece of your childhood.</p>
+
+              <label class="upload-btn">
+                Add childhood photo
+                <input type="file" id="childUploadA" accept="image/*" hidden>
+              </label>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="panel childhood-note">
+          <span>♡</span>
+          <p>
+            We were two little strangers, living our own stories,
+            until life brought us together.
+          </p>
+        </div>
+
+      </section>
+
+      <!-- STORY -->
+      <section class="page" id="page-story">
+
+        <div class="page-intro">
+          <span class="eyebrow">EVERY CHAPTER MATTERS</span>
+          <h1>Our <em>Story.</em></h1>
+          <p>From the first hello to everything still waiting for us.</p>
+        </div>
+
+        <div class="timeline" id="timeline"></div>
+
+        <button class="primary-btn" id="addTimelineBtn">
+          + Add a chapter
+        </button>
+
+      </section>
+
+      <!-- LETTERS (WITH REPLY SECTION) -->
+      <section class="page" id="page-letters">
+
+        <div class="page-intro">
+          <span class="eyebrow">WORDS FROM THE HEART</span>
+          <h1>Letters <em>to You.</em></h1>
+          <p>Write a letter and leave sweet replies under each other's words.</p>
+        </div>
+
+        <div class="panel editor-panel">
+          <div class="future-add-row">
+            <select id="letterFrom">
+              <option value="Niyayesh">From Niyayesh</option>
+              <option value="Artin">From Artin</option>
+            </select>
+            <input id="letterTitle" placeholder="A little title for this letter...">
+          </div>
+
+          <textarea id="letterBody" placeholder="Dear you..."></textarea>
+
+          <div class="editor-footer">
+            <span>Written with love ♡</span>
+            <button class="primary-btn" id="saveLetterBtn">
+              Save letter
+            </button>
+          </div>
+        </div>
+
+        <div class="letter-grid" id="letterGrid"></div>
+
+      </section>
+
+      <!-- KISS VOICE NOTES -->
+      <section class="page" id="page-kisses">
+
+        <div class="page-intro">
+          <span class="eyebrow">SWEET SOUNDS OF LOVE</span>
+          <h1>Kiss <em>Voice Notes 💋</em></h1>
+          <p>Record and send cute kiss voice messages to each other anytime.</p>
+        </div>
+
+        <div class="panel editor-panel">
+          <h3>Send a kiss voice note ♡</h3>
+
+          <div class="future-add-row">
+            <select id="kissSender">
+              <option value="Niyayesh">From Niyayesh 💋</option>
+              <option value="Artin">From Artin 💋</option>
+            </select>
+
+            <input id="kissTitle" placeholder="Caption (e.g., Goodnight kiss, Mwah! 💕)...">
+          </div>
+
+          <div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:4px">
+            <button type="button" class="primary-btn" id="recordKissBtn">
+              🎙️ Start Recording Kiss
+            </button>
+            <button type="button" class="small-btn" id="stopKissBtn" style="display:none">
+              ⏹️ Stop & Save Kiss
+            </button>
+            <span id="kissRecordStatus" class="muted">Tap to record a voice kiss with your mic</span>
+          </div>
+        </div>
+
+        <div class="letter-grid" id="kissGrid"></div>
+
+      </section>
+
+      <!-- SAFE PLACE -->
+      <section class="page" id="page-safe">
+
+        <div class="page-intro">
+          <span class="eyebrow">NO JUDGMENT, JUST LOVE</span>
+          <h1>A Safe <em>Place.</em></h1>
+          <p>A quiet corner for difficult days and honest feelings.</p>
+        </div>
+
+        <div class="safe-layout">
+
+          <div class="panel safe-message">
+            <span class="large-heart">♡</span>
+            <h2>It's okay to have hard days.</h2>
+            <p>
+              You don't have to be perfect to be loved.
+              We can listen, learn and try again.
+            </p>
+          </div>
+
+          <div class="panel editor-panel">
+            <h3>What is on your mind?</h3>
+            <textarea id="safeBody" placeholder="Write whatever you need..."></textarea>
+            <button class="primary-btn" id="saveSafeBtn">
+              Keep this note
+            </button>
+          </div>
+
+        </div>
+
+        <div class="private-notes" id="safeNotes"></div>
+
+      </section>
+
+      <!-- HEALTH -->
+      <section class="page" id="page-health">
+
+        <div class="page-intro">
+          <span class="eyebrow">TAKE CARE OF OURSELVES</span>
+          <h1>Our <em>Health.</em></h1>
+          <p>Cycle & PMS timing, fiber intake, crying time, vitamins and shower time.</p>
+        </div>
+
+        <div class="health-section">
+
+          <!-- PERIOD & PMS TRACKER -->
+          <div class="panel">
+
+            <span class="eyebrow">MENSTRUAL CYCLE & PMS</span>
+            <h2>Period & PMS Time ♡</h2>
+            <p class="muted">Track cycle dates, next start and PMS window</p>
+
+            <label for="periodPerson">Whose cycle?</label>
+            <select id="periodPerson">
+              <option value="Niyayesh">Niyayesh</option>
+              <option value="Artin">Artin</option>
+            </select>
+
+            <label for="cycleLength">Cycle length (days)</label>
+            <input id="cycleLength" type="number" min="15" max="60" value="28">
+
+            <label for="pmsDays">PMS days before period</label>
+            <input id="pmsDays" type="number" min="1" max="14" value="5">
+
+            <label for="periodStart">Period start date</label>
+            <input id="periodStart" type="date">
+
+            <label for="periodEnd">Period end date</label>
+            <input id="periodEnd" type="date">
+
+            <button class="primary-btn" id="savePeriod">
+              Save period & PMS ♡
+            </button>
+
+            <div class="period-result" id="periodResult">
+              No period data yet.
+            </div>
+
+            <div id="periodHistory"></div>
+
+          </div>
+
+          <!-- FIBER TRACKER -->
+          <div class="panel">
+
+            <span class="eyebrow">DAILY NUTRITION</span>
+            <h2>Fiber Intake 🌿</h2>
+            <p class="muted" id="fiberTodayTotal">Today's total: 0g</p>
+
+            <label for="fiberPerson">Person</label>
+            <select id="fiberPerson">
+              <option value="Niyayesh">Niyayesh</option>
+              <option value="Artin">Artin</option>
+            </select>
+
+            <label for="fiberGrams">Fiber amount (grams)</label>
+            <input id="fiberGrams" type="number" min="1" max="120" placeholder="For example: 8">
+
+            <label for="fiberNotes">Food source / note</label>
+            <input id="fiberNotes" placeholder="Oats, lentils, berries, veggies...">
+
+            <button class="primary-btn" id="saveFiberBtn">
+              Save fiber intake
+            </button>
+
+            <div id="fiberList"></div>
+
+          </div>
+
+        </div>
+
+        <div class="health-section">
+
+          <!-- EMOTIONS & CRYING TIME -->
+          <div class="panel">
+
+            <span class="eyebrow">EMOTIONAL WELLBEING</span>
+            <h2>Crying Time & Feelings ♡</h2>
+            <p class="muted">
+              It's okay to cry. Record the time, duration and your heart.
+            </p>
+
+            <label for="cryPerson">Person</label>
+            <select id="cryPerson">
+              <option value="Niyayesh">Niyayesh</option>
+              <option value="Artin">Artin</option>
+            </select>
+
+            <label for="cryDate">Date</label>
+            <input type="date" id="cryDate">
+
+            <label for="cryTime">Time of crying / feeling</label>
+            <input type="time" id="cryTime">
+
+            <label for="cryDuration">Crying duration (e.g. 15 mins)</label>
+            <input id="cryDuration" placeholder="For example: 20 mins">
+
+            <label for="cryMood">How are you feeling?</label>
+            <select id="cryMood">
+              <option>Crying / Sad</option>
+              <option>Overwhelmed</option>
+              <option>Happy tears</option>
+              <option>Stressed</option>
+              <option>Relieved</option>
+            </select>
+
+            <label for="cryReason">What happened? (Optional)</label>
+            <textarea id="cryReason" placeholder="You can write about it..."></textarea>
+
+            <button class="primary-btn" id="saveCry">
+              Save crying & feelings
+            </button>
+
+            <div id="cryList"></div>
+
+          </div>
+
+          <!-- VITAMINS & SHOWER TIME -->
+          <div class="panel">
+
+            <span class="eyebrow">DAILY VITAMINS & SELF CARE</span>
+            <h2>Vitamins & Shower Time</h2>
+            <p class="muted">Keep track of daily supplements and shower times.</p>
+
+            <label for="vitaminPerson">Person</label>
+            <select id="vitaminPerson">
+              <option value="Niyayesh">Niyayesh</option>
+              <option value="Artin">Artin</option>
+            </select>
+
+            <label for="vitaminName">Vitamin or supplement name</label>
+            <input id="vitaminName" placeholder="For example: Vitamin D / Iron">
+
+            <label for="vitaminTarget">Daily target</label>
+            <input id="vitaminTarget" placeholder="For example: 1 capsule">
+
+            <label for="vitaminTaken">Amount taken today</label>
+            <input id="vitaminTaken" placeholder="For example: 1 capsule">
+
+            <button class="primary-btn" id="saveVitamin">
+              Save vitamin record
+            </button>
+
+            <div id="vitaminList"></div>
+
+            <hr style="border:0;border-top:1px solid var(--border);margin:14px 0">
+
+            <label for="showerPerson">Shower person</label>
+            <select id="showerPerson">
+              <option value="Niyayesh">Niyayesh</option>
+              <option value="Artin">Artin</option>
+            </select>
+
+            <label for="showerDate">Shower date</label>
+            <input type="date" id="showerDate">
+
+            <label for="showerTime">Shower time</label>
+            <input type="time" id="showerTime">
+
+            <button class="primary-btn" id="saveShower">
+              Save shower time
+            </button>
+
+            <div id="showerList"></div>
+
+          </div>
+
+        </div>
+
+        <div class="panel">
+          <span class="eyebrow">OUR LITTLE ROUTINES</span>
+          <h2>Taking care of ourselves</h2>
+          <div id="healthSummary"></div>
+        </div>
+
+      </section>
+
+      <!-- ACHIEVEMENTS -->
+      <section class="page" id="page-achievements">
+
+        <div class="page-intro">
+          <span class="eyebrow">EVERY LITTLE STEP COUNTS</span>
+          <h1>Our Little <em>Wins.</em></h1>
+          <p>
+            Celebrating every success, every milestone and every good day.
+          </p>
+        </div>
+
+        <div class="panel achievement-editor">
+
+          <h2>Add a new achievement ✦</h2>
+
+          <label for="achievementPerson">Whose achievement?</label>
+          <select id="achievementPerson">
+            <option value="Niyayesh">Niyayesh</option>
+            <option value="Artin">Artin</option>
+            <option value="Both">Both of us</option>
+          </select>
+
+          <label for="achievementTitle">What happened?</label>
+          <input id="achievementTitle" placeholder="I did something amazing...">
+
+          <label for="achievementDate">Date</label>
+          <input id="achievementDate" type="date">
+
+          <label for="achievementType">Category</label>
+          <select id="achievementType">
+            <option value="success">Achievement</option>
+            <option value="good">A good moment</option>
+            <option value="milestone">A special milestone</option>
+          </select>
+
+          <label for="achievementDescription">Tell us more</label>
+          <textarea id="achievementDescription" placeholder="Write about this beautiful moment..."></textarea>
+
+          <button class="primary-btn" id="saveAchievement">
+            Save this moment ♡
+          </button>
+
+        </div>
+
+        <div class="achievement-tabs">
+          <button class="filter-btn active" data-achievement-filter="all">
+            Everything
+          </button>
+
+          <button class="filter-btn" data-achievement-filter="Niyayesh">
+            Niyayesh
+          </button>
+
+          <button class="filter-btn" data-achievement-filter="Artin">
+            Artin
+          </button>
+
+          <button class="filter-btn" data-achievement-filter="Both">
+            Together
+          </button>
+        </div>
+
+        <div class="achievement-grid" id="achievementGrid"></div>
+
+      </section>
+
+      <!-- PLANS & FUTURE -->
+      <section class="page" id="page-plans">
+
+        <div class="page-intro">
+          <span class="eyebrow">THINGS WE WANT TO DO</span>
+          <h1>Our Plans & <em>Future.</em></h1>
+          <p>Before our anniversary and plans for our future together or individually.</p>
+        </div>
+
+        <div class="panel anniversary-panel">
+
+          <span class="eyebrow">BEFORE OUR ANNIVERSARY</span>
+          <h2>Pre-anniversary checklist</h2>
+
+          <div class="progress-track">
+            <div id="anniversaryProgress"></div>
+          </div>
+
+          <span id="anniversaryPercent">0% completed</span>
+
+          <div id="anniversaryList"></div>
+
+          <div class="inline-add">
+            <input id="anniversaryInput" placeholder="Something to do before our anniversary...">
+            <button id="addAnniversaryBtn">+</button>
+          </div>
+
+        </div>
+
+        <div class="panel planner-panel">
+
+          <div class="panel-heading">
+            <div>
+              <span class="eyebrow">SHARED & PERSONAL</span>
+              <h3>Plans for our future</h3>
+            </div>
+
+            <div class="filter-tabs" id="futurePlanTabs">
+              <button class="filter-btn active" data-plan-owner="all">All</button>
+              <button class="filter-btn" data-plan-owner="Both">Shared (Us)</button>
+              <button class="filter-btn" data-plan-owner="Niyayesh">Niyayesh</button>
+              <button class="filter-btn" data-plan-owner="Artin">Artin</button>
+            </div>
+          </div>
+
+          <div class="future-add-row">
+            <select id="planOwnerSelect">
+              <option value="Both">Shared (Both of us)</option>
+              <option value="Niyayesh">Niyayesh only</option>
+              <option value="Artin">Artin only</option>
+            </select>
+
+            <input id="planInput" placeholder="Write a plan for the future...">
+            <button class="primary-btn" id="addPlanBtn">+ Add plan</button>
+          </div>
+
+          <div id="planList" style="margin-top:14px"></div>
+
+        </div>
+
+      </section>
+
+      <!-- PROMISES WE NEVER FORGET -->
+      <section class="page" id="page-promises">
+
+        <div class="page-intro">
+          <span class="eyebrow">SACRED TO OUR HEART</span>
+          <h1>Promises We <em>Never Forget.</em></h1>
+          <p>The promises we make to each other and keep close forever.</p>
+        </div>
+
+        <div class="panel editor-panel">
+          <h3>Write a promise to never forget ♡</h3>
+
+          <div class="future-add-row">
+            <select id="promiseWho">
+              <option value="Both of us">Both of us</option>
+              <option value="Niyayesh to Artin">Niyayesh to Artin</option>
+              <option value="Artin to Niyayesh">Artin to Niyayesh</option>
+            </select>
+
+            <input id="promiseDate" type="date">
+          </div>
+
+          <input id="promiseTitle" placeholder="Promise title (e.g., Always talk honestly before sleeping)...">
+          <textarea id="promiseBody" placeholder="Why this promise matters so much to us..."></textarea>
+
+          <div class="editor-footer">
+            <span>Written in sky blue & heart ♡</span>
+            <button class="primary-btn" id="savePromiseBtn">
+              Save promise
+            </button>
+          </div>
+        </div>
+
+        <div class="promise-grid" id="promiseGrid"></div>
+
+      </section>
+
+      <!-- FOOD -->
+      <section class="page" id="page-food">
+
+        <div class="page-intro">
+          <span class="eyebrow">A LITTLE LOVE ON A PLATE</span>
+          <h1>Made With <em>Love.</em></h1>
+          <p>All the delicious things I want to make for you.</p>
+        </div>
+
+        <div class="food-hero">
+          <span>♡</span>
+          <div>
+            <h2>My little recipe collection</h2>
+            <p>
+              Someday, these recipes will become our favorite memories.
+            </p>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <span class="muted">Our future dinner table</span>
+          <button class="primary-btn" id="addFoodBtn">
+            + Add a meal
+          </button>
+        </div>
+
+        <div class="food-grid" id="foodGrid"></div>
+
+      </section>
+
+      <!-- WISHES -->
+      <section class="page" id="page-wishes">
+
+        <div class="page-intro">
+          <span class="eyebrow">DREAM A LITTLE BIGGER</span>
+          <h1>A Jar Full <em>of Us.</em></h1>
+          <p>Little wishes for our future.</p>
+        </div>
+
+        <div class="wish-box">
+
+          <div class="jar">✧</div>
+          <h2>Our universe is full of dreams.</h2>
+          <p id="wishTotal">0 wishes collected</p>
+
+          <div class="inline-add">
+            <input id="wishInput" placeholder="One little wish...">
+            <button id="addWishBtn">+</button>
+          </div>
+
+        </div>
+
+        <div class="wish-grid" id="wishGrid"></div>
+
+      </section>
+
+      <!-- WEDDING -->
+      <section class="page" id="page-wedding">
+
+        <div class="page-intro">
+          <span class="eyebrow">SOMEDAY, SOMEWHERE</span>
+          <h1>The Day We <em>Dream Of.</em></h1>
+          <p>A little space to imagine our future celebration.</p>
+        </div>
+
+        <div class="wedding-card">
+
+          <span class="eyebrow">TOGETHER, ALWAYS</span>
+
+          <div class="wedding-flower">✿</div>
+
+          <h2>Niyayesh <span>&</span> Artin</h2>
+
+          <p>And so, our next chapter begins...</p>
+
+          <div class="wedding-line"></div>
+
+          <label for="weddingDate">Our dream date</label>
+          <input id="weddingDate" type="date">
+
+          <label for="weddingVenue">Our dream venue</label>
+          <input id="weddingVenue" placeholder="Where do we want to celebrate?">
+
+          <label for="weddingColors">Our wedding colors</label>
+          <input id="weddingColors" placeholder="Our favorite wedding palette...">
+
+          <label for="weddingBudget">Our wedding budget</label>
+          <input id="weddingBudget" placeholder="Our estimated budget">
+
+          <label for="weddingMessage">Our dream invitation</label>
+          <textarea id="weddingMessage" placeholder="Our dream invitation..."></textarea>
+
+          <label for="weddingDetails">Little details of our wedding</label>
+          <textarea id="weddingDetails" placeholder="Flowers, music, decorations and all the little details..."></textarea>
+
+          <button class="primary-btn" id="saveWeddingBtn">
+            Save our dream
+          </button>
+
+        </div>
+
+      </section>
+
+      <!-- PRIVATE -->
+      <section class="page" id="page-private">
+
+        <div class="page-intro">
+          <span class="eyebrow">JUST FOR ME</span>
+          <h1>My Private <em>Space.</em></h1>
+          <p>A personal corner for my everyday wellbeing.</p>
+        </div>
+
+        <div class="tracker-grid">
+
+          <article class="panel tracker">
+            <span>☾</span>
+            <h3>My mood</h3>
+
+            <select id="moodSelect">
+              <option value="">Choose your mood</option>
+              <option>Happy</option>
+              <option>Calm</option>
+              <option>Sad</option>
+              <option>Stressed</option>
+              <option>Excited</option>
+            </select>
+
+            <button class="small-btn" id="saveMoodBtn">
+              Save mood
+            </button>
+          </article>
+
+          <article class="panel tracker">
+            <span>💧</span>
+            <h3>Water tracker</h3>
+
+            <strong id="waterCount">0 / 8</strong>
+
+            <div class="water-actions">
+              <button id="waterMinus">−</button>
+              <button id="waterPlus">+</button>
+            </div>
+          </article>
+
+          <article class="panel tracker">
+            <span>☾</span>
+            <h3>Sleep tracker</h3>
+
+            <input id="sleepHours" type="number" min="0" max="24" placeholder="Hours slept">
+
+            <button class="small-btn" id="saveSleepBtn">
+              Save
+            </button>
+          </article>
+
+          <article class="panel tracker">
+            <span>✦</span>
+            <h3>Daily reflection</h3>
+
+            <textarea id="dailyNote" placeholder="One thing I am grateful for..."></textarea>
+
+            <button class="small-btn" id="saveDailyBtn">
+              Save today
+            </button>
+          </article>
+
+        </div>
+
+        <div class="panel">
+
+          <h3>My music corner</h3>
+
+          <p class="muted">
+            Add a song or playlist link that makes your day better.
+          </p>
+
+          <div class="inline-add">
+            <input id="musicInput" placeholder="Paste a music link...">
+            <button id="addMusicBtn">+</button>
+          </div>
+
+          <div id="musicList"></div>
+
+        </div>
+
+      </section>
+
+      <!-- ABOUT -->
+      <section class="page" id="page-about">
+
+        <div class="page-intro">
+          <span class="eyebrow">TWO PEOPLE, ONE LITTLE WORLD</span>
+          <h1>All About <em>Us.</em></h1>
+          <p>The little details that make our story ours.</p>
+        </div>
+
+        <div class="about-grid">
+
+          <article class="panel about-person">
+            <div class="about-avatar">N</div>
+            <h2>Niyayesh</h2>
+            <span>One half of our universe</span>
+          </article>
+
+          <article class="panel about-person">
+            <div class="about-avatar second">A</div>
+            <h2>Artin</h2>
+            <span>The other half</span>
+          </article>
+
+        </div>
+
+        <div class="panel editor-panel">
+          <h3>Our little description</h3>
+
+          <textarea id="aboutText" placeholder="Write something about us..."></textarea>
+
+          <button class="primary-btn" id="saveAboutBtn">
+            Save
+          </button>
+        </div>
+
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="footer">
+        <span>✦</span>
+        OUR LITTLE UNIVERSE
+        <span>♡</span>
+        <p>Made of memories, dreams and us.</p>
+      </footer>
+
+    </div>
+
+  </main>
+
+</div>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal">
+
+  <div class="modal">
+    <button class="modal-close" id="modalClose">×</button>
+    <div id="modalContent"></div>
+  </div>
+
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script src="./index.js"></script>
+
+<script>
+  lucide.createIcons();
+</script>
+
+</body>
+</html>
